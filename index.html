@@ -1018,7 +1018,7 @@
           <div class="${isLocked ? 'w-28 h-28 sm:w-32 sm:h-32' : 'w-24 h-24 sm:w-28 sm:h-28'} rounded-3xl bg-matcha-50 border-2 border-dashed border-matcha-300 flex items-center justify-center text-matcha-500 mb-4 rfid-pulse">
             <i data-lucide="contact-2" class="${isLocked ? 'w-14 h-14' : 'w-12 h-12'}"></i>
           </div>
-          <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">Menunggu Kartu RFID...</h3>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">Menunggu Kartu RFID</h3>
           <p class="text-xs sm:text-sm text-slate-500 max-w-sm mt-2 leading-relaxed">
             Silakan tempelkan kartu RFID siswa pada alat pembaca untuk menampilkan foto profil dan mencatat presensi otomatis.
           </p>
@@ -1028,7 +1028,7 @@
       if (res && res.type === 'NOT_FOUND') {
         spotlightHtml = `
           <div class="h-full flex flex-col items-center justify-center text-center p-6 sm:p-8 animate-pop-in">
-            <div class="w-24 h-24 rounded-3xl bg-rose-100 text-rose-600 flex items-center justify-center mb-4 ring-4 ring-rose-200">
+            <div class="w-40 h-40 rounded-3xl bg-rose-100 text-rose-600 flex items-center justify-center mb-4 ring-4 ring-rose-200">
               <i data-lucide="shield-alert" class="w-12 h-12"></i>
             </div>
             <span class="px-3.5 py-1 rounded-full bg-rose-100 text-rose-700 text-xs font-extrabold uppercase tracking-wider">Kartu Tidak Dikenal</span>
